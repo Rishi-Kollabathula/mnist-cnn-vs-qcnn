@@ -1,0 +1,6 @@
+data/
+cnn_mnist_results/
+qcnn_mnist_results/
+__pycache__/
+*.ipynb_checkpoints
+.DS_Store
